@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/loewenthal-corp/terraform-provider-parasail/compare/terraform-provider-parasail-v0.2.0...terraform-provider-parasail-v0.2.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **provider:** round-trip deployment state, track failed waits, polish docs and tests ([#16](https://github.com/loewenthal-corp/terraform-provider-parasail/issues/16)) ([98ff870](https://github.com/loewenthal-corp/terraform-provider-parasail/commit/98ff8700584051da36f3132c9594b36364e988b6))
+
 ## [0.2.0](https://github.com/loewenthal-corp/terraform-provider-parasail/compare/terraform-provider-parasail-v0.1.0...terraform-provider-parasail-v0.2.0) (2026-11-17)
 
 
